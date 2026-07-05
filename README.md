@@ -1,8 +1,8 @@
 # 📝 Static Blog - Shuvranshu Sekhar Sahoo
 
-A modern, fully static blog built with pure HTML, CSS, and JavaScript. This project is a part of my main website/portfolio portal hosted at [sahooshuvranshu.github.io](https://sahooshuvranshu.github.io).
+A modern, fully static blog built with pure HTML, CSS, and JavaScript. This project is a part of my main website/portfolio portal hosted at [sahooshuvranshu.is-a.dev](https://sahooshuvranshu.is-a.dev).
 
-🌐 **Live Demo:** https://sahooshuvranshu.github.io/blog/
+🌐 **Live Demo:** https://sahooshuvranshu.is-a.dev/blog/
 
 ---
 
@@ -33,7 +33,7 @@ blog/
 
 **Shuvranshu Sekhar Sahoo**
 
-- Portfolio: [sahooshuvranshu.github.io](https://sahooshuvranshu.github.io)
-- Blog: [sahooshuvranshu.github.io/blog](https://sahooshuvranshu.github.io/blog)
-- Socials: [sahooshuvranshu.github.io/socials](https://sahooshuvranshu.github.io/socials/)
+- Portfolio: [sahooshuvranshu.is-a.dev](https://sahooshuvranshu.is-a.dev)
+- Blog: [sahooshuvranshu.is-a.dev/blog](https://sahooshuvranshu.is-a.dev/blog)
+- Socials: [sahooshuvranshu.is-a.dev/socials](https://sahooshuvranshu.is-a.dev/socials/)
 - GitHub: [@SahooShuvranshu](https://github.com/SahooShuvranshu)

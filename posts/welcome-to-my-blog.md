@@ -48,7 +48,7 @@ const myStack = {
 I believe in the power of community and collaboration. If you have questions, suggestions, or just want to connect:
 
 - Check out my [GitHub](https://github.com/SahooShuvranshu) for my open-source work
-- Visit my [portfolio](https://sahooshuvranshu.github.io) to see my projects
+- Visit my [portfolio](https://sahooshuvranshu.is-a.dev) to see my projects
 - Follow me on social media for updates and discussions
 
 ## What's Next?
